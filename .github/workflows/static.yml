@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orion 23576 RO199 | FIRST Tech Challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#0b1020;color:#e8ecff;line-height:1.6}
+header{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px;background:linear-gradient(135deg,#0b1020,#121a3a)}
+h1{font-size:clamp(2.4rem,5vw,4rem);font-weight:700}
+h1 span{color:#3bdcff}
+p{opacity:.9}
+.btn{margin-top:25px;display:inline-block;padding:14px 34px;border-radius:30px;background:#3bdcff;color:#081018;text-decoration:none;font-weight:600}
+nav{position:sticky;top:0;background:rgba(10,15,35,.85);backdrop-filter:blur(10px);z-index:10}
+nav ul{display:flex;justify-content:center;gap:28px;list-style:none;padding:14px}
+nav a{color:#e8ecff;text-decoration:none;font-weight:500}
+section{padding:90px 20px;max-width:1200px;margin:auto}
+section h2{text-align:center;font-size:2.2rem;margin-bottom:20px}
+.section-desc{text-align:center;max-width:800px;margin:0 auto 50px;opacity:.85}
+.grid{display:grid;gap:30px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#141b3d;border-radius:18px;padding:30px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
+.stat{background:#10183a;border-radius:16px;padding:25px}
+.stat strong{display:block;font-size:2rem;color:#3bdcff}
+.timeline{border-left:2px solid #3bdcff;padding-left:30px}
+.event{margin-bottom:30px}
+footer{text-align:center;padding:40px;opacity:.7}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Orion <span>23576</span> RO199</h1>
+    <p>Echipă FIRST Tech Challenge din România, orientată spre inginerie, performanță și impact educațional.</p>
+    <a href="#about" class="btn">Descoperă echipa</a>
+  </div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">Despre</a></li>
+<li><a href="#stats">Statistici</a></li>
+<li><a href="#robot">Robot</a></li>
+<li><a href="#history">Istoric</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="about">
+<h2>Cine suntem</h2>
+<p class="section-desc">
+Orion 23576 RO199 este o echipă de robotică ce participă în competiția FIRST Tech Challenge. Activitatea noastră acoperă proiectare mecanică, electronică, programare, strategie și outreach.
+</p>
+<div class="grid grid-3">
+<div class="card"><h3>Mecanică</h3><p>Design CAD, transmisii eficiente, sisteme intake & outtake optimizate pentru scoring.</p></div>
+<div class="card"><h3>Programare</h3><p>Autonomie, PID, encodere, viziune computerizată cu AprilTag.</p></div>
+<div class="card"><h3>Outreach</h3><p>Educație STEM, sponsori, documentație și implicare comunitară.</p></div>
+</div>
+</section>
+
+<section id="stats">
+<h2>Date cheie</h2>
+<div class="stats">
+<div class="stat"><strong>23576</strong>Team Number</div>
+<div class="stat"><strong>FTC</strong>Competition</div>
+<div class="stat"><strong>RO199</strong>Region</div>
+<div class="stat"><strong>4+</strong>Subechipe</div>
+</div>
+</section>
+
+<section id="robot">
+<h2>Robot competițional</h2>
+<p class="section-desc">
+Robot proiectat pentru fiabilitate, consistență și adaptare rapidă la cerințele jocului FTC.
+</p>
+<div class="grid grid-3">
+<div class="card"><h3>Drive</h3><p>Sistem de deplasare stabil și precis, optimizat pentru control și viteză.</p></div>
+<div class="card"><h3>Autonomie</h3><p>Traiectorii precise și aliniere automată cu elemente de joc.</p></div>
+<div class="card"><h3>Scoring</h3><p>Intake rapid și outtake constant pentru maximizarea punctajului.</p></div>
+</div>
+</section>
+
+<section id="history">
+<h2>Parcursul echipei</h2>
+<div class="timeline">
+<div class="event"><h3>Formarea echipei</h3><p>Crearea echipei Orion și primele prototipuri funcționale.</p></div>
+<div class="event"><h3>Primele competiții</h3><p>Participare la regionale FTC și acumulare de experiență.</p></div>
+<div class="event"><h3>Optimizare continuă</h3><p>Îmbunătățiri mecanice și software bazate pe testare.</p></div>
+<div class="event"><h3>Obiective viitoare</h3><p>Performanță constantă și impact STEM extins.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="section-desc">
+Pentru colaborări, sponsorizări sau proiecte educaționale.
+</p>
+<p style="text-align:center"><strong>Email:</strong> orion23576@gmail.com</p>
+</section>
+
+<footer>
+<p>© 2026 Orion 23576 RO199 · FIRST Tech Challenge</p>
+</footer>
+
+</body>
+</html>
